@@ -1,0 +1,29 @@
+package ucb.estudo.escolademusica;
+
+public class PianoExercicio extends InstrumentoMusical {
+
+    private int numeroTeclas;
+
+    public PianoExercicio(String nome, String material, int teclas) {
+        super(nome, material);
+        this.numeroTeclas = teclas;
+    }
+
+    @Override
+    public void tocar() {
+        System.out.println("Tocando uma bela melodia no " + nome + " usando " + numeroTeclas + " teclas.");
+        System.out.println("Executando uma sonata clássica");
+    }
+
+    @Override
+    public void afinar() {
+        super.afinar();
+        System.out.println("Ajustando a tensão das cordas internas do piano");
+    }
+
+    @Override
+    public void mostrarInformacoes() {
+        super.mostrarInformacoes();
+        System.out.println("Número de teclas: " + numeroTeclas);
+    }
+}
